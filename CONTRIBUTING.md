@@ -30,7 +30,7 @@ Thank you for your interest in contributing to this project! We welcome contribu
 ## 🚀 Getting Started
 
 ### Prerequisites
-- .NET 9 SDK
+- .NET 10 SDK
 - Git
 - A code editor (Visual Studio, VS Code, or Rider)
 

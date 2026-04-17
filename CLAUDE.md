@@ -5,7 +5,7 @@ Guidance for AI assistants working in this repository.
 ## Project Overview
 
 Educational reference implementation of all 23 Gang of Four design patterns in
-modern C# 12 on .NET 9. The repo is a single console application that
+modern C# 14 on .NET 10. The repo is a single console application that
 demonstrates each pattern via an interactive-style sequence of `Console.WriteLine`
 demos driven from `Program.cs`.
 
@@ -19,7 +19,7 @@ matter more than micro-optimizations or clever abstractions.
 LearnDesignPatterns/
 ├── DesignPatternsPractice.sln              # Solution (single project)
 ├── DesignPatternsPractice.App/
-│   ├── DesignPatternsPractice.App.csproj   # net9.0, Nullable+ImplicitUsings enabled
+│   ├── DesignPatternsPractice.App.csproj   # net10.0, Nullable+ImplicitUsings enabled
 │   ├── Program.cs                          # Top-level statements; runs every demo
 │   ├── README.md                           # App-level pattern catalog
 │   └── DesignPatterns/
@@ -97,7 +97,7 @@ locally. Broken markdown links in the three checked files will fail CI.
 ### Code style
 - `Nullable` and `ImplicitUsings` are both `enable` in the `.csproj` — rely on
   the implicit `System.*` usings; don't re-add them.
-- Target C# 12 features where they add clarity: records, pattern matching,
+- Target C# 14 features where they add clarity: records, pattern matching,
   expression-bodied members, collection expressions, primary constructors.
 - Follow [Microsoft C# coding conventions](https://learn.microsoft.com/dotnet/csharp/fundamentals/coding-style/coding-conventions).
   `dotnet format` is the source of truth for whitespace.
