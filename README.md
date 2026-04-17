@@ -1,13 +1,13 @@
-# 🎯 Design Patterns Practice (.NET 9)
+# 🎯 Design Patterns Practice (.NET 10)
 
-[![.NET](https://img.shields.io/badge/.NET-9.0-blue.svg)](https://dotnet.microsoft.com/)
-[![C#](https://img.shields.io/badge/C%23-12.0-green.svg)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![.NET](https://img.shields.io/badge/.NET-10.0-blue.svg)](https://dotnet.microsoft.com/)
+[![C#](https://img.shields.io/badge/C%23-14.0-green.svg)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
 > **Master all 23 Gang of Four design patterns with comprehensive C# examples and real-world use cases!**
 
-A complete, production-ready implementation of design patterns using modern C# 12 and .NET 9, perfect for learning, teaching, and professional reference.
+A complete, production-ready implementation of design patterns using modern C# 14 and .NET 10, perfect for learning, teaching, and professional reference.
 
 ## 🌟 What Makes This Special?
 
@@ -24,8 +24,8 @@ A complete, production-ready implementation of design patterns using modern C# 1
 - **Progressive complexity** from simple to advanced implementations
 
 ### 🚀 **Modern & Professional**
-- **Latest C# 12 features** (records, pattern matching, nullable types)
-- **.NET 9 optimizations** and best practices
+- **Latest C# 14 features** (records, pattern matching, nullable types)
+- **.NET 10 optimizations** and best practices
 - **Enterprise-grade examples** (e-commerce, banking, gaming)
 - **Comprehensive testing** guidance and examples
 
@@ -265,7 +265,7 @@ If this project helped you master design patterns, please consider giving it a s
 ## 🏅 Why This Repository?
 
 ✅ **Complete & Comprehensive** - All 23 patterns with real examples  
-✅ **Modern & Current** - Latest C# 12 and .NET 9 features  
+✅ **Modern & Current** - Latest C# 14 and .NET 10 features  
 ✅ **Production-Ready** - Code you can actually use in projects  
 ✅ **Learning-Focused** - Built specifically for education  
 ✅ **Industry-Relevant** - Examples from real business domains  

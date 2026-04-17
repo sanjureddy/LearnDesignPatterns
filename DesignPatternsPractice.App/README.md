@@ -1,11 +1,11 @@
-# 🎯 Design Patterns Practice (.NET 9)
+# 🎯 Design Patterns Practice (.NET 10)
 
-[![.NET](https://img.shields.io/badge/.NET-9.0-blue.svg)](https://dotnet.microsoft.com/)
-[![C#](https://img.shields.io/badge/C%23-12.0-green.svg)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![.NET](https://img.shields.io/badge/.NET-10.0-blue.svg)](https://dotnet.microsoft.com/)
+[![C#](https://img.shields.io/badge/C%23-14.0-green.svg)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
-A comprehensive implementation of all 23 Gang of Four design patterns in C# using .NET 9, with real-world examples and detailed explanations.
+A comprehensive implementation of all 23 Gang of Four design patterns in C# using .NET 10, with real-world examples and detailed explanations.
 
 ## 🧠 What Are Design Patterns?
 
@@ -222,7 +222,7 @@ DesignPatternsPractice.App/
 ## 🛠️ Getting Started
 
 ### Prerequisites
-- [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 - Visual Studio 2022, VS Code, or JetBrains Rider
 - Git
 
@@ -267,7 +267,7 @@ dotnet run --project DesignPatternsPractice.App
 
 ### Each Pattern Includes:
 - 📖 **Detailed README** with real-world analogies
-- 💻 **Working C# Code** with modern .NET 9 features
+- 💻 **Working C# Code** with modern .NET 10 features
 - 🌍 **Multiple Examples** showing different use cases
 - ✅ **Best Practices** and when to avoid the pattern
 - 🧪 **Testing Examples** and implementation tips
@@ -328,7 +328,7 @@ dotnet run --project DesignPatternsPractice.App
 
 ## 🚀 Modern C# Features Used
 
-This project showcases modern C# and .NET 9 features:
+This project showcases modern C# and .NET 10 features:
 
 - **Records** for immutable data structures
 - **Pattern Matching** with switch expressions
@@ -411,7 +411,7 @@ This project is licensed under the MIT License - see the [LICENSE](../LICENSE) f
 - **23 Design Patterns** - Complete Gang of Four implementation
 - **100+ Code Examples** - Real-world scenarios and use cases
 - **Comprehensive Documentation** - Every pattern explained in detail
-- **.NET 9** - Latest C# features and best practices
+- **.NET 10** - Latest C# features and best practices
 - **Production Ready** - Patterns used in enterprise applications
 
 ## 🌟 Star History

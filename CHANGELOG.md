@@ -55,6 +55,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Migrated target framework from `net9.0` to `net10.0`
+- Updated CI workflow to use the `10.0.x` .NET SDK
+- Refreshed README badges and prerequisite docs to reference .NET 10 / C# 14
+
 ### Planned
 - Unit test project with comprehensive pattern testing
 - Additional real-world examples for each pattern
